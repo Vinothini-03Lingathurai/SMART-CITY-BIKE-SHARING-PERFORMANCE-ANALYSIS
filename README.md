@@ -18,3 +18,16 @@ Analyze station operating status
 Compare bike availability across locations
 Analyze availability by contract name
 Support operational decision-making through interactive filtering
+
+⭐ Skills Demonstrated
+
+Power BI DAX Power Query Data Cleaning Data Modelling Data Visualization Dashboard Development KPI Analysis Business Analysis
+
+Author
+
+Vinothini L
+Aspiring Data Analyst | Power BI | Excel | SQL | Data Visualization
+
+Connect
+
+If you found this project useful, feel free to ⭐ the repository and connect with me on LinkedIn.
